@@ -1,28 +1,30 @@
-# Faculty feedback and publication
+# Faculty feedback and portfolio updates
 
-## Required initial feedback - not completed
+## Feedback received
 
-- [ ] Show the rendered portfolio to faculty in class **before publishing the new website**.
-- Faculty name:
-- Date:
-- Feedback:
-- Changes made in response:
+Faculty feedback was supplied by Marco on December 7, 2026.
 
-## Before merging
+### Strengths
 
-- [ ] Verify education, expected graduation, email, and all experience details.
-- [ ] Review the public r-sum- (phone number and ZIP code are omitted).
-- [ ] Review the three project descriptions; add available source/report links when ready.
-- [ ] Add LinkedIn or a professional photo if desired (both optional).
-- [ ] Verify every navigation link and the r-sum- PDF in Chrome.
-- [ ] Check the layout on a phone or a narrow browser window.
-- [ ] Record and incorporate faculty feedback above.
+- Clear connection between Computer Science & Systems and the Technical Communication minor.
+- Clear introduction, projects, skills, experience, resume, and contact sections.
 
-## Publish and verify
+### Requested improvements
 
-- [ ] Merge the draft into `main` after faculty review.
-- [ ] Confirm GitHub Pages deployment succeeds.
-- [ ] Open https://marco-pg.github.io/ and test the published site.
-- [ ] Submit the live URL to Canvas when the assignment asks for it.
+- Add actual Road Rage and Java Swing screenshots and GitHub project repositories.
+- Publish the LLM report as a PDF writing sample.
+- Explain a specific City of Tacoma technical problem and its outcome.
+- Add LinkedIn and make GitHub project work available.
 
-The existing welcome page is already published. This draft does not change that live page until merged.
+## Implementation checklist
+
+- [x] Add the exact LinkedIn profile URL supplied by Marco.
+- [x] Update the Swing entry to Game of Craps.
+- [x] Expand City of Tacoma experience with the supplied 3D mapping software troubleshooting steps and observed outcome.
+- [x] Create Road Rage and Game of Craps repositories with project descriptions, technologies, and learning notes.
+- [ ] Add the supplied screenshots to the website and repositories.
+- [ ] Upload and link the supplied LLM report PDF.
+- [ ] Add the actual Java source files and run instructions to both project repositories; files are still needed from Marco.
+- [ ] Verify the final published screenshots, PDF links, navigation, and mobile layout.
+
+The project repositories currently contain documentation. Source code is explicitly marked as pending upload.
