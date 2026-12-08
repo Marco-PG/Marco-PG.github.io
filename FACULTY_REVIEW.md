@@ -22,9 +22,9 @@ Faculty feedback was supplied by Marco on December 7, 2026.
 - [x] Update the Swing entry to Game of Craps.
 - [x] Expand City of Tacoma experience with the supplied 3D mapping software troubleshooting steps and observed outcome.
 - [x] Create Road Rage and Game of Craps repositories with project descriptions, technologies, and learning notes.
-- [ ] Add the supplied screenshots to the website and repositories.
-- [ ] Upload and link the supplied LLM report PDF.
+- [x] Add the supplied screenshots to the website and repositories.
+- [x] Publish and link the supplied LLM report PDF; all five pages preserve the original wording and appearance.
 - [ ] Add the actual Java source files and run instructions to both project repositories; files are still needed from Marco.
-- [ ] Verify the final published screenshots, PDF links, navigation, and mobile layout.
+- [x] Verify the published screenshots, PDF download, project repository links, section navigation, and mobile layout.
 
-The project repositories currently contain documentation. Source code is explicitly marked as pending upload.
+The project repositories contain documentation and actual application screenshots. Source code is explicitly marked as pending upload. Marco will provide the Java project ZIPs later.
